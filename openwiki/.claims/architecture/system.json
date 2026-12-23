@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:3295d7955778c8ad84e61a6e1297767507571a30c1de0996dbfad0d96a47d1c5",
+  "claims": [
+    {
+      "id": "claim_afb2c28607634fefb296a355fb1dfd90",
+      "statement": "Plain HTML/CSS/JavaScript sources define deterministic scenario calculations, seeded uncertainty paths and presentation. A Node built-in-only build inlines the sources into two self-contained HTML artifacts. Visitor inputs remain browser-local under the documented privacy controls; no runtime AI, account or backend is required. Social weights are heuristics and do not silently alter technology curves.",
+      "evidence": [
+        {
+          "resource": "repo://MODEL.md",
+          "version": "repo-file-v1:sha256:d3abff662a3be3b29863b2b1a8a1c82f9619ec21c5f51238de4a0d5ad9fe6c3f"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.7.2",
+    "at": "2026-10-19T15:42:23.559Z"
+  }
+}
